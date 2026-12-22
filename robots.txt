@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seoexpertexpart-dot.github.io/sitemap.xml
